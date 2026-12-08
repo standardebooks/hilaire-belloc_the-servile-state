@@ -31,21 +31,21 @@
 		<dc:title id="title">The Servile State</dc:title>
 		<meta property="file-as" refines="#title">Servile State, The</meta>
 		<dc:subject id="subject-1">Socialism</dc:subject>
-		<dc:subject id="subject-2">Great Britain--Economic policy</dc:subject>
-		<dc:subject id="subject-3">Social history</dc:subject>
-		<dc:subject id="subject-4">Economic history</dc:subject>
-		<dc:subject id="subject-5">Industrial policy</dc:subject>
-		<dc:subject id="subject-6">Collectivism</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85124118</meta>
+		<dc:subject id="subject-2">Great Britain--Economic policy</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85056679</meta>
+		<dc:subject id="subject-3">Social history</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85123948</meta>
+		<dc:subject id="subject-4">Economic history</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85040817</meta>
+		<dc:subject id="subject-5">Industrial policy</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85065977</meta>
+		<dc:subject id="subject-6">Collectivism</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85028261</meta>
 		<meta property="schema:genre">Philosophy</meta>
